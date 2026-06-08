@@ -1,0 +1,6 @@
+servidor/target/
+cliente-js/node_modules/
+cliente-python/__pycache__/
+cliente-python/.venv/
+*.class
+*.log
